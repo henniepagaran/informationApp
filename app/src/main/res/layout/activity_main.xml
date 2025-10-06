@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnEarthquake"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Earthquake Safety" />
+
+    <Button
+        android:id="@+id/btnFlood"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Flood Safety" />
+
+    <Button
+        android:id="@+id/btnFire"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fire Safety" />
+
+    <Button
+        android:id="@+id/btnTyphoon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Typhoon Safety" />
+
+    <Button
+        android:id="@+id/btnHotlines"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Emergency Hotlines" />
+
+    <Button
+        android:id="@+id/btnMap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Find Safe Zone" />
+
+</LinearLayout>
